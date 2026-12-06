@@ -1,11 +1,6 @@
-# h3-lean-checks
+# H3 Lean Checks
 
-Machine-checked consistency checks for the lookup tables hard-coded in
-[uber/h3](https://github.com/uber/h3), written in Lean 4.
-
-> **Independent project.** This repository is not affiliated with, endorsed by,
-> or maintained by Uber or the H3 maintainers. "H3" refers to the open-source
-> [H3 geospatial indexing system](https://h3geo.org/).
+Hobby project exploring the use of Claude to generate code correctness proofs in Lean 4. The proofs are focused on the excellent H3 geospatial indexing system [uber/h3](https://github.com/uber/h3).
 
 ## License and attribution
 
@@ -48,13 +43,3 @@ lake build
 ```
 
 Then update the expected version in `SpotChecks.lean`.
-
-## Status
-
-- [x] M0 — project skeleton, H3 pinned
-- [x] M1 — table extraction, shape and spot checks
-- [ ] M2 — base-cell neighbor rules
-- [ ] M3 — base-cell location rules
-- [ ] M4 — icosahedron face rules
-- [ ] M5 — neighbor-digit tables against lattice arithmetic
-- [ ] M6 — results write-up
