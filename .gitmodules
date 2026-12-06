@@ -1,0 +1,3 @@
+[submodule "vendor/h3"]
+	path = vendor/h3
+	url = https://github.com/uber/h3
