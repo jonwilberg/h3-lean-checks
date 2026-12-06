@@ -7,10 +7,12 @@ Machine-checked consistency checks for the lookup tables hard-coded in
 > or maintained by Uber or the H3 maintainers. "H3" refers to the open-source
 > [H3 geospatial indexing system](https://h3geo.org/).
 
-## Attribution
+## License and attribution
+
+This project is licensed under the [Apache License 2.0](LICENSE).
 
 The files in `H3Lean/Tables/` are generated from H3's source code, copyright
-Uber Technologies, Inc., licensed under the
+Uber Technologies, Inc., also licensed under the
 [Apache License 2.0](https://github.com/uber/h3/blob/master/LICENSE).
 H3 itself is included as a git submodule (`vendor/h3`) and is not modified.
 
