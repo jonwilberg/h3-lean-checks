@@ -186,7 +186,12 @@ def int_row(r: list[int]) -> str:
 
 def generate() -> dict[Path, str]:
     symbols = load_symbols()
-    version = git("describe", "--tags", "--exact-match")
+    try:
+        version = git("describe", "--tags", "--exact-match")
+    except subprocess.CalledProcessError:
+        raise SystemExit(
+            "vendor/h3 is not checked out at a release tag (or its tags were not "
+            "fetched). Run: git -C vendor/h3 fetch --tags")
     commit = git("rev-parse", "HEAD")
     n_bc = symbols["NUM_BASE_CELLS"]
     n_faces = symbols["NUM_ICOSA_FACES"]
